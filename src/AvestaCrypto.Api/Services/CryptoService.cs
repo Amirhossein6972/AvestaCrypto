@@ -26,13 +26,13 @@ public class CryptoService : ICryptoService
         symbol = symbol.Trim().ToUpperInvariant();
 
         var cryptoCurrencyResponse = await GetCryptoCurrency(symbol, ct);
-        if (!cryptoCurrencyResponse.Sucess)
+        if (!cryptoCurrencyResponse.Success)
         {
             throw new Exception(cryptoCurrencyResponse.ErrorMessage);
         }
 
         var exchangeRatesResponse = await GetExchangeRates(symbol, cryptoCurrencyResponse.Data, ct);
-        if (!exchangeRatesResponse.Sucess)
+        if (!exchangeRatesResponse.Success)
         {
             throw new Exception(exchangeRatesResponse.ErrorMessage);
         }
@@ -77,7 +77,7 @@ public class CryptoService : ICryptoService
         result.Data.PriceGBP = Math.Round(priceEur * eurToGbp, 8);
         result.Data.PriceAUD = Math.Round(priceEur * eurToAud, 8);
         result.Data.RetrievedAtUtc = DateTime.UtcNow;
-        result.Sucess = true;
+        result.Success = true;
         return result;
     }
 
@@ -128,7 +128,7 @@ public class CryptoService : ICryptoService
             return result;
         }
 
-        result.Sucess = true;
+        result.Success = true;
         return result;
     }
 
