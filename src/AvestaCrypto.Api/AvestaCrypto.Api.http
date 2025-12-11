@@ -1,0 +1,6 @@
+@AvestaCrypto.Api_HostAddress = http://localhost:5104
+
+GET {{AvestaCrypto.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

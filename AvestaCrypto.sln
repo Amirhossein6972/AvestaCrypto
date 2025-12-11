@@ -1,0 +1,39 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36203.30
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AvestaCrypto.Api", "src\AvestaCrypto.Api\AvestaCrypto.Api.csproj", "{6DBBDA6C-6CBF-4DCD-A605-DFAAB8D91080}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "src", "src", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "test", "test", "{814A8C7F-14FE-4287-B2A1-099F5D97E0BB}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AvestaCrypto.Test", "test\AvestaCrypto.Test\AvestaCrypto.Test.csproj", "{BFBC8580-EC87-403C-A071-7C73BF9E4024}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6DBBDA6C-6CBF-4DCD-A605-DFAAB8D91080}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6DBBDA6C-6CBF-4DCD-A605-DFAAB8D91080}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6DBBDA6C-6CBF-4DCD-A605-DFAAB8D91080}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6DBBDA6C-6CBF-4DCD-A605-DFAAB8D91080}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BFBC8580-EC87-403C-A071-7C73BF9E4024}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BFBC8580-EC87-403C-A071-7C73BF9E4024}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BFBC8580-EC87-403C-A071-7C73BF9E4024}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BFBC8580-EC87-403C-A071-7C73BF9E4024}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{6DBBDA6C-6CBF-4DCD-A605-DFAAB8D91080} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{BFBC8580-EC87-403C-A071-7C73BF9E4024} = {814A8C7F-14FE-4287-B2A1-099F5D97E0BB}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {95365F34-DA3D-4474-8EC0-0CEEAD616EFB}
+	EndGlobalSection
+EndGlobal
